@@ -1,16 +1,18 @@
 fx_version 'cerulean'
 game 'gta5'
 lua54 'yes'
-author 'sanyo'
-description 'Menu that allows players to input information for various things'
-version '1.0.0'
+author 'Kakarot (Ascend port)'
+description 'Collection of shell models with exports for creating them'
+version '1.2.0'
+this_is_a_map 'yes'
 
-client_script 'client.lua'
-
-ui_page 'html/index.html'
+client_scripts {
+    'client/main.lua',
+    'client/optional.lua'
+}
 
 files {
-    'html/index.html',
-    'html/styles/*.css',
-    'html/script.js'
+    'stream/starter_shells_k4mb1.ytyp'
 }
+
+data_file 'DLC_ITYP_REQUEST' 'stream/starter_shells_k4mb1.ytyp'
