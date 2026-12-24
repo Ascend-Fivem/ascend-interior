@@ -111,7 +111,7 @@ exports('CreateLesterShell', function(spawn)
 end)
 
 exports('CreateRanchShell', function(spawn)
-    local exit = json.decode('{"x":-1.257, "y":-5.469, "z":2.5, "h":270.57,}')
+    local exit = json.decode('{"x":-1.257, "y":-5.469, "z":2.5, "h":270.57}')
     local model = 'shell_ranch'
     return CreateShell(spawn, exit, model)
 end)
@@ -142,7 +142,7 @@ end)
 
 exports('CreateGarageMed', function(spawn)
     local exit = json.decode('{"x": 13.90, "y": 1.63, "z": 1.0, "h": 87.05}')
-    local model = 'shell_garagemed'
+    local model = 'shell_garagem'
     return CreateShell(spawn, exit, model)
 end)
 
@@ -167,5 +167,11 @@ end)
 exports('CreateWarehouse1', function(spawn)
     local exit = { x = -8.95, y = 0.51, z = 1.04, h = 268.82 }
     local model = 'shell_warehouse1'
+    return CreateShell(spawn, exit, model)
+end)
+
+exports('CreateFurniMotelStandard', function(spawn)
+    local exit = json.decode('{"x": -0.43, "y": -2.51, "z": 1.0, "h": 271.29}')
+    local model = 'standardmotel_shell'
     return CreateShell(spawn, exit, model)
 end)

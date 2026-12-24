@@ -7,6 +7,7 @@ version '1.2.0'
 this_is_a_map 'yes'
 
 client_scripts {
+    '@ascend-base/bridge/qb/names.lua', -- keep first
     'client/main.lua',
     'client/optional.lua'
 }
@@ -16,3 +17,5 @@ files {
 }
 
 data_file 'DLC_ITYP_REQUEST' 'stream/starter_shells_k4mb1.ytyp'
+
+provide 'qb-interior'
